@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the associated manuscript (Burke MJ, Yue Y, Han J, et al., manuscript under review)."
+title: "imageJ-percent-fluoro-area: ImageJ macro for percent stained area within a region of interest"
+abstract: "ImageJ macro that measures an ROI area and the percentage of it occupied by thresholded pixels."
+type: software
+license: MIT
+authors:
+  - family-names: Burke
+    given-names: Matthew J.
+    orcid: "https://orcid.org/0000-0002-9112-5452"
+    affiliation: "Department of Molecular Microbiology and Immunology, School of Medicine, University of Missouri, Columbia, MO"
+repository-code: "https://github.com/mjburke3/imageJ-percent-fluoro-area"
+keywords:
+  - "ImageJ"
+  - "macro"
+  - "image analysis"
+  - "histology"
