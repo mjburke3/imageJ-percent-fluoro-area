@@ -4,6 +4,8 @@ title: "imageJ-percent-fluoro-area: ImageJ macro for percent stained area within
 abstract: "ImageJ macro that measures an ROI area and the percentage of it occupied by thresholded pixels."
 type: software
 license: MIT
+doi: "10.5281/zenodo.25732501"
+version: "1.0"
 authors:
   - family-names: Burke
     given-names: Matthew J.

@@ -3,7 +3,7 @@
 An ImageJ macro that measures the area of a hand-drawn region of interest (ROI) and the percentage of that area occupied by thresholded (stained) pixels. It was used to quantify graft area and myosin-positive (muscle) area in regenerated human muscle grafts.
 
 > **Citation:** Burke MJ, Yue Y, Han J, et al. Manuscript under review.
-> **Archived release (DOI):** https://doi.org/(PENDING)
+> **Archived release (DOI):** https://doi.org/10.5281/zenodo.25732501 (v1.0)
 
 ## File
 
